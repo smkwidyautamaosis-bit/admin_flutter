@@ -1,0 +1,48 @@
+name: admin_portal_absensi
+description: Portal Admin Web untuk Sistem Absensi SMK Widya Utama.
+publish_to: 'none' # Remove this line if you plan to publish to pub.dev
+
+version: 1.0.0+1
+
+environment:
+  sdk: '>=3.0.0 <4.0.0' # Flutter 3.10 atau lebih baru direkomendasikan
+
+dependencies:
+  flutter:
+    sdk: flutter
+
+  # Firebase
+  firebase_core: ^3.1.1
+  firebase_auth: ^5.1.1
+  cloud_firestore: ^5.0.2
+  # cloud_functions: ^5.0.1 <-- DIHAPUS
+
+  # State Management & Service Locator
+  provider: ^6.1.2
+
+  # Navigation
+  go_router: ^14.2.0
+
+  # Local Storage
+  shared_preferences: ^2.2.3
+
+  # Utility
+  intl: ^0.19.0
+  http: ^1.2.1
+  excel: ^4.0.0
+  universal_html: ^2.2.4
+  file_picker: ^8.0.6
+
+  # UI
+  qr_flutter: ^4.1.0
+  flutter_spinkit: ^5.2.1
+  cupertino_icons: ^1.0.6
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+
+  flutter_lints: ^4.0.0
+
+flutter:
+  uses-material-design: true
